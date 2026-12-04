@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Textdetektiven – läs mellan raderna på engelska</title>
+  <meta name="description" content="Utmaning i engelska för åk 7–9: läs mellan raderna, ton och attityd, ironi, opålitliga berättare, fakta eller åsikt och textens syfte – korta engelska texter från nivå 1 till Kluring.">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-04">
+  <meta name="theme-color" content="#2d3b5e">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <section class="screen" id="home">
+      <h1>Textdetektiven</h1>
+      <p class="lead">Läs mellan raderna på engelska – för dig som vill ha en riktig utmaning. Varje station klättrar från <b>Nivå 1</b> till <b>Kluring</b>.</p>
+      <div class="stations">
+        <button class="station" data-go="led" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><circle cx="26" cy="21" r="14" fill="none" stroke="#2d3b5e" stroke-width="5"/><path d="M36 31 L52 44" stroke="#2d3b5e" stroke-width="7" stroke-linecap="round"/><path d="M19 21 h14" stroke="#c75b2a" stroke-width="4" stroke-linecap="round"/></svg><b>Ledtrådar</b><small>dra slutsatser och bevisa dem</small><em class="reach" id="reach-led"></em><i id="star-led"></i></button>
+        <button class="station" data-go="ton" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><path d="M8 40 A24 24 0 0 1 56 40" fill="none" stroke="#2d3b5e" stroke-width="5" stroke-linecap="round"/><path d="M32 40 L46 20" stroke="#c75b2a" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="40" r="5" fill="#2d3b5e"/></svg><b>Tonläget</b><small>ordval, ton och attityd</small><em class="reach" id="reach-ton"></em><i id="star-ton"></i></button>
+        <button class="station" data-go="iro" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><path d="M10 10 h44 a6 6 0 0 1 6 6 v14 a6 6 0 0 1 -6 6 h-30 l-10 8 v-8 h-4 a6 6 0 0 1 -6 -6 v-14 a6 6 0 0 1 6 -6z" fill="none" stroke="#2d3b5e" stroke-width="4" stroke-linejoin="round"/><path d="M22 27 q10 -8 20 0" fill="none" stroke="#c75b2a" stroke-width="4" stroke-linecap="round"/></svg><b>Ironi</b><small>säger de vad de menar?</small><em class="reach" id="reach-iro"></em><i id="star-iro"></i></button>
+        <button class="station" data-go="ber" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><circle cx="22" cy="16" r="9" fill="none" stroke="#2d3b5e" stroke-width="4.5"/><path d="M6 44 c2 -12 30 -12 32 0" fill="none" stroke="#2d3b5e" stroke-width="4.5" stroke-linecap="round"/><path d="M44 8 l12 0 M44 18 l12 0 M44 28 l8 0" stroke="#c75b2a" stroke-width="4" stroke-linecap="round"/><path d="M42 36 l14 -6" stroke="#2d3b5e" stroke-width="3" stroke-dasharray="3 3"/></svg><b>Berättaren</b><small>går hen att lita på?</small><em class="reach" id="reach-ber"></em><i id="star-ber"></i></button>
+        <button class="station" data-go="fak" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><path d="M32 6 v36 M14 42 h36" stroke="#2d3b5e" stroke-width="4.5" stroke-linecap="round"/><path d="M8 16 h48" stroke="#2d3b5e" stroke-width="4" stroke-linecap="round"/><path d="M4 30 l6 -14 l6 14 z M48 30 l6 -14 l6 14 z" fill="#c75b2a"/></svg><b>Fakta eller åsikt</b><small>och vad vill texten?</small><em class="reach" id="reach-fak"></em><i id="star-fak"></i></button>
+        <button class="station" data-go="slut" type="button"><svg class="ico" viewBox="0 0 64 48" aria-hidden="true"><rect x="12" y="4" width="40" height="40" rx="6" fill="none" stroke="#2d3b5e" stroke-width="4.5"/><path d="M20 16 h24 M20 25 h24 M20 34 h14" stroke="#2d3b5e" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="36" r="8" fill="#c75b2a"/></svg><b>Slutfallet</b><small>åtta blandade uppgifter</small><em class="reach" id="reach-slut"></em><i id="star-slut"></i></button>
+      </div>
+      <div class="row homefoot">
+        <button class="ghost" id="to-info" type="button">För läraren</button>
+        <button class="ghost" id="big" type="button" aria-pressed="false">Visa för klassen</button>
+      </div>
+      <p class="fine">Texterna och uppgifterna är på engelska, förklaringarna på svenska. Alla texter är skrivna för appen. Gratis, utan konto och utan reklam. Ingenting om dig lämnar enheten.</p>
+    </section>
+
+    <section class="screen" id="info" hidden>
+      <h2>För läraren</h2>
+      <div class="card">
+        <p><b>Vad appen tränar.</b> Avancerad läsförståelse på engelska för elever i åk 7–9 som vill ha mer: att dra slutsatser och belägga dem i texten, höra ton och attityd i ordval, känna igen ironi, underdrift och överdrift, genomskåda en opålitlig jag-berättare, skilja fakta från åsikt och avgöra en texts syfte. Alla texter är korta och skrivna för appen.</p>
+        <p><b>Lgr22, engelska 7–9 (centralt innehåll):</b></p>
+        <ul class="lgr">
+          <li><b>EN.7-9.2.2</b> Talad engelska och texter som är instruerande, informerande, beskrivande, berättande, diskuterande, argumenterande och kontaktskapande … till exempel samtal, intervjuer, nyheter, reportage och tidningsartiklar.</li>
+          <li><b>EN.7-9.2.3</b> Skönlitteratur och annan fiktion, även i talad och filmatiserad form.</li>
+          <li><b>EN.7-9.2.5</b> Strategier för att uppfatta detaljer och förstå sammanhang samt för att anpassa lyssnande och läsning till framställningens form, innehåll och syfte.</li>
+          <li><b>EN.7-9.2.6</b> Sökning och värdering av innehåll i muntliga och skriftliga källor av olika slag, utifrån olika syften.</li>
+          <li><b>EN.7-9.2.7</b> Språkliga företeelser, däribland … ord med olika stilvärden och fasta språkliga uttryck … i det språk eleverna möter.</li>
+        </ul>
+        <p><b>Så kan du använda den på en lektion:</b></p>
+        <ol>
+          <li>Projicera en station med "Visa för klassen", låt klassen läsa texten och rösta – och be dem peka ut beviset innan någon trycker.</li>
+          <li>Låt eleverna arbeta i par med en station (3–5 minuter per omgång); varje station börjar med regeln och ett löst exempel.</li>
+          <li>Avsluta med stationens diskussionsfråga, eller låt eleverna skriva en egen kort text med en opålitlig berättare eller dold ironi.</li>
+        </ol>
+        <p class="fine">Nivå 1 motsvarar ungefär åk 7–8, Nivå 2 åk 9 och Kluring ett smakprov på gymnasiet. Svårigheten går ner ett steg efter två missar i rad. Stjärnor och nivåer sparas bara på den här enheten.</p>
+      </div>
+    </section>
+
+    <section class="screen station-screen" id="led" hidden></section>
+    <section class="screen station-screen" id="ton" hidden></section>
+    <section class="screen station-screen" id="iro" hidden></section>
+    <section class="screen station-screen" id="ber" hidden></section>
+    <section class="screen station-screen" id="fak" hidden></section>
+    <section class="screen station-screen" id="slut" hidden></section>
+  </main>
+  <script src="core.js"></script>
+  <script src="texts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
