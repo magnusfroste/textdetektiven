@@ -1,12 +1,39 @@
 # Textdetektiven
 
-Avancerad läsförståelse på engelska för åk 7–9 – en utmaning för dig som vill mer än vanliga läsfrågor:
-dra slutsatser och bevisa dem, höra ton och attityd i ordval, känna igen ironi, genomskåda en opålitlig
-jag-berättare, skilja fakta från åsikt och avgöra vad en text vill. Korta engelska originaltexter
-(skrivna för appen), gränssnitt och förklaringar på svenska. Ren HTML, CSS och JavaScript utan byggsteg;
-`core.js` är Skolappars stationsmotor (oförändrad), `texts.js` är innehållet och `app.js` skärmarna.
+Utmaning i engelska för åk 7–9: läs mellan raderna, ton, ironi, opålitliga berättare, fakta eller åsikt och textens syfte – från nivå 1 till Kluring.
+
+![Textdetektiven](https://www.skolappar.org/images/670167b7521ee064123b9ffdb1dff70f.png)
+
+**Spela:** https://textdetektiven.skolappar.org · **På Skolappar:** [skolappar.org/app/textdetektiven](https://www.skolappar.org/app/textdetektiven) · öppen källkod (MIT)
+
+## Om appen
+
+Textdetektiven är läsförståelse på engelska för dig som vill mer – en klurig utmaning för elever i åk 7–9 som tycker att vanliga läsfrågor är för lätta. Du drar slutsatser och bevisar dem genom att peka i texten, ställer in en skribents ton och attityd på ett reglage och sorterar ironi, underdrift, överdrift, situationsironi och dramatisk ironi. Du avslöjar en opålitlig jag-berättare och skiljer fakta från åsikt och vinklade fakta, och avgör vad en text vill: informera, övertala eller sälja. Varje station klättrar från Nivå 1 (åk 7–8) via Nivå 2 (åk 9) till Kluring (gymnasiet), med ledtrådar i tre steg, en extra stjärna utan ledtråd och en förklaring efter varje svar. Alla 81 korta engelska texter är skrivna för appen, förklaringarna är på svenska, och appen tränar läsförståelse, skönlitteratur, nyhetstexter och argumenterande texter enligt Lgr22.
+
+## Läroplanen
+
+Textdetektiven följer Lgr22 och tränar det här centrala innehållet:
+
+- **Engelska, åk 7–9 – Lyssna och läsa – reception:** Talad engelska och texter som är instruerande, informerande, beskrivande, berättande, diskuterande, argumenterande och kontaktskapande – varje slag för sig eller i olika kombinationer – till exempel samtal, intervjuer, nyheter, reportage och tidningsartiklar. (EN.7-9.2.2)
+- **Engelska, åk 7–9 – Lyssna och läsa – reception:** Skönlitteratur och annan fiktion, även i talad och filmatiserad form. (EN.7-9.2.3)
+- **Engelska, åk 7–9 – Lyssna och läsa – reception:** Strategier för att uppfatta detaljer och förstå sammanhang samt för att anpassa lyssnande och läsning till framställningens form, innehåll och syfte. (EN.7-9.2.5)
+- **Engelska, åk 7–9 – Lyssna och läsa – reception:** Sökning och värdering av innehåll i muntliga och skriftliga källor av olika slag, utifrån olika syften. (EN.7-9.2.6)
+- **Engelska, åk 7–9 – Lyssna och läsa – reception:** Språkliga företeelser, däribland uttal, grammatiska strukturer och satsbyggnad, ord med olika stilvärden och fasta språkliga uttryck samt stavning, i det språk eleverna möter. (EN.7-9.2.7)
+
+## Om Skolappar
+
+Textdetektiven är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Textdetektiven körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
+
+## Kör lokalt
+
+Vanlig HTML, CSS och JavaScript utan byggsteg. Servera mappen med valfri webbserver:
+
+```bash
+python3 -m http.server 8080
+```
 
 ## Stationer
+
 1. **Ledtrådar** (inferens) – välj slutsatsen och *bevisa* den genom att trycka på meningen i texten som stöder
    den. Meningar som inte bevisar något får en förklaring ("det är vad han påstår – inget bevis").
 2. **Tonläget** (ton och attityd) – först ett labb: byt ord i en beskrivning (slim/thin/skinny,
@@ -23,6 +50,7 @@ jag-berättare, skilja fakta från åsikt och avgöra vad en text vill. Korta en
 6. **Slutfallet** – åtta blandade uppgifter från alla stationer, med samma stege och ledtrådar.
 
 ## Utmaningen
+
 - **Stege per station:** Nivå 1 (åk 7–8) → Nivå 2 (åk 9) → **Kluring** (smakprov på gymnasiet). Eleven väljer
   startnivå; två rätt i rad på första försöket ger en nivå upp, två missar i rad ett steg ner. Högsta nivå visas
   på stationens kort och i resultatet.
@@ -33,22 +61,18 @@ jag-berättare, skilja fakta från åsikt och avgöra vad en text vill. Korta en
 - Varje station börjar med regeln på en rad och ett löst exempel, och slutar med "Det här kan du nu" kopplat
   till Lgr22 och en diskussionsfråga för klassen. "Visa för klassen" gör texten större för projektor.
 
-## Lgr22 (engelska, 7–9)
-- **EN.7-9.2.2** Texter som är … diskuterande, argumenterande … till exempel nyheter, reportage och tidningsartiklar.
-- **EN.7-9.2.3** Skönlitteratur och annan fiktion.
-- **EN.7-9.2.5** Strategier för att uppfatta detaljer och förstå sammanhang samt anpassa läsningen till
-  framställningens form, innehåll och syfte.
-- **EN.7-9.2.6** Sökning och värdering av innehåll i muntliga och skriftliga källor.
-- **EN.7-9.2.7** Språkliga företeelser, däribland … ord med olika stilvärden.
-
-Samma id:n finns i `curriculum.json`.
-
 ## Innehåll
+
 81 uppgifter (15 per station, 21 i Ironi), minst fem per nivå och station, så en omgång om fem uppgifter dras
 ur minst tre gånger så många. `node tests/content.test.cjs` kontrollerar innehållet (bevis som pekar på riktiga
 meningar, laddade ord som finns i texten, att varje sort ironi erbjuds på sin nivå).
 
-## Skolappar
-- Kottens hörn (uppe till vänster, 80 × 80 px) är tomt på alla skärmar.
-- Kodsnutten `kotten.js` rapporterar `round_start`, `level` (stationens nummer), `hint`, `round_done` och `sound_off`.
-- Inget lämnar enheten; stjärnor och nivåer sparas i `localStorage`. Ljud görs i webbläsaren, ingen talsyntes.
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
